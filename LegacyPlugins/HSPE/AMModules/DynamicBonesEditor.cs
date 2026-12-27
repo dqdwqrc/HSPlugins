@@ -1213,6 +1213,8 @@ namespace HSPE.AMModules
             }
             else
                 db.SetupParticles();
+
+            ParticleChainIntegrity.Prune(db);
         }
 
         public override void UpdateGizmos()
